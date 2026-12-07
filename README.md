@@ -42,7 +42,7 @@ pip install -e .
 pytest
 ```
 
-Requires Python 3.11 or later. PyTorch, Flower and Opacus are large; the
+Requires Python 3.12 or later. PyTorch, Flower and Opacus are large; the
 partitioning, averaging, cost and metric code runs with numpy and pandas
 alone, and their tests run without the deep-learning stack.
 
