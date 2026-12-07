@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "fedlearn-health: federated, differentially private clinical risk models"
+type: software
+license: Apache-2.0
+version: "0.0.1"
+abstract: "Trains a clinical risk model across simulated hospitals without moving patient data and measures the accuracy cost of differential privacy."
+authors:
+  - family-names: "Hasan"
+    given-names: "Md Mehedi"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   <- add your ORCID iD
+repository-code: "https://github.com/mdmehedihasangithu/fedlearn-health"
+# doi: "10.5281/zenodo.XXXXXXX"   <- add after the first Zenodo release
+# date-released: "2027-MM-DD"     <- set at each release
+keywords:
+  - "federated learning"
+  - "differential privacy"
+  - "health informatics"
+  - "Flower"
+references:
+  - type: article
+    title: "Addressing privacy and ethical considerations in health information management systems (IMS)"
+    authors:
+      - family-names: "Rahman"
+        given-names: "M. A."
+      - family-names: "Jim"
+        given-names: "M. M. I."
+      - family-names: "Hasan"
+        given-names: "Md Mehedi"
+    journal: "International Journal of Health and Medical"
+    year: 2024
+    volume: "1"
+    issue: "2"
+    start: "1"
+    end: "13"
