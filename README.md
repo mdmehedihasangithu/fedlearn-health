@@ -26,8 +26,8 @@ It is part of an open-source program on secure, explainable AI for real-time
 risk detection in U.S. financial and healthcare information systems, and
 builds on:
 
-> Rahman, M. A., Jim, M. M. I., & Hasan, M. M. (2024). Addressing privacy and
-> ethical considerations in health information management systems (IMS).
+> Rahman, M. A., Jim, M. M. I., Uzzaman, A., & Hasan, M. M. (2024). Addressing
+> privacy and ethical considerations in health information management systems (IMS).
 > *International Journal of Health and Medical, 1*(2), 1–13.
 
 ## Installation
